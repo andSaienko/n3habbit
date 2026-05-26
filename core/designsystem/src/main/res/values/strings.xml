@@ -1,0 +1,7 @@
+<resources>
+    <string name="menu_button_hub">Хаб</string>
+    <string name="menu_button_quests">Квести</string>
+    <string name="menu_button_battle">Битва</string>
+    <string name="menu_button_stats">Стати</string>
+    <string name="menu_button_loot">Лут</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="menu_button_hub">Hub</string>
+    <string name="menu_button_quests">Quests</string>
+    <string name="menu_button_battle">Battle</string>
+    <string name="menu_button_stats">Stats</string>
+    <string name="menu_button_loot">Loot</string>
+</resources>
