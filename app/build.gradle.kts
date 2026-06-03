@@ -1,4 +1,5 @@
 plugins {
+    id("n3habbit.hilt")
     id("n3habbit.android.application")
 }
 

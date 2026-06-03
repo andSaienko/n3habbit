@@ -30,6 +30,8 @@ class AndroidLibraryComposeConventionPlugin : Plugin<Project> {
             add("implementation", platform(libs.findLibrary("androidx-compose-bom").get()))
             add("implementation", libs.findLibrary("androidx-compose-material3").get())
             add("implementation", libs.findLibrary("androidx-compose-ui").get())
+            add("debugImplementation", libs.findLibrary("androidx-compose-ui-tooling").get())
+            add("debugImplementation", libs.findLibrary("androidx-compose-ui-tooling-preview").get())
         }
     }
 }

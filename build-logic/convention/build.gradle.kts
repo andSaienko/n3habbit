@@ -7,6 +7,8 @@ group = "com.n3.habbit.buildlogic"
 dependencies {
     compileOnly(libs.android.gradlePlugin)
     compileOnly(libs.kotlin.gradlePlugin)
+    compileOnly(libs.hilt.gradlePlugin)
+    compileOnly(libs.ksp.gradlePlugin)
 }
 
 gradlePlugin {
@@ -18,6 +20,10 @@ gradlePlugin {
         register("androidLibraryCompose") {
             id = "n3habbit.android.library"
             implementationClass = "AndroidLibraryComposeConventionPlugin"
+        }
+        register("androidHilt") {
+            id = "n3habbit.hilt"
+            implementationClass = "AndroidHiltConventionPlugin"
         }
     }
 }
